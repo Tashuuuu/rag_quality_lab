@@ -54,8 +54,3 @@ LLM (BM25, 120-word chunks):
 | 30/30 | 30/30 | 1.000 | 18/30 | 5/30 | 8/8 | 0.673 |
 
 Per-question outputs are in `results/`. See [WRITEUP.md](WRITEUP.md) for what failed and why.
-
-## AI use
-Claude (Anthropic) wrote the code, test questions and documentation, and reviewed the results.
-I ran the project, applied a rate-limit fix it suggested and produced the LLM results.
-The corpus is Python's own documentation text (PSF License).
