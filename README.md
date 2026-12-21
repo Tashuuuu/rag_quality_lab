@@ -1,7 +1,6 @@
 # RAG Answer Quality Lab
 
-A small retrieval-augmented Q&A system over 24 Python standard-library module docs,
-with an evaluation harness for retrieval hit-rate and answer faithfulness.
+A small retrieval-augmented Q&A system over 24 Python standard-library module docs, with an evaluation harness for retrieval hit-rate and answer faithfulness.
 No third-party packages. Python 3.10+.
 
 ## Run
@@ -12,10 +11,9 @@ python -m unittest discover -s tests
 python evaluate.py      # offline: BM25 vs TF-IDF, 60 vs 120 word chunks
 ```
 
-For LLM answers and faithfulness, set a Groq API key in the terminal (no `.env` file is read):
+For LLM answers and faithfulness, set your Groq API key in the terminal itself (no `.env` file is needed):
 ```bash
 export GROQ_API_KEY=your_key          # PowerShell: $env:GROQ_API_KEY="your_key"
-python rag.py "How do I prompt for a password with echo turned off?"
 python evaluate.py --llm
 ```
 
